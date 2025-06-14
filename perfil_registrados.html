@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Registrado</title>
+    <link rel="stylesheet" href="perfil_registrados.css">
+    <link rel="shortcut icon" href="imagenes/Logo.png" type="image/x-icon">
+</head>
+<body>
+    <div class="logo">
+        <div class="logo-izq">
+            <img src="imagenes/Logo.png" alt="Logo TagMED" onclick="location.href='planes.html'">
+            <h1>Bienvenido a TagMED</h1>
+        </div>
+    </div>
+    <div class="perfil-layout">
+        <div class="galeria-marca galeria-contenedor">
+            <h3 class="galeria">Galería de visitas</h3>
+            <div id="galeriaFotosMarca" class="galeria-fotos-grid">
+                <div class="casilla-foto-marca foto-casilla" data-index="0"></div>
+                <div class="casilla-foto-marca foto-casilla" data-index="1"></div>
+                <div class="casilla-foto-marca foto-casilla" data-index="2"></div>
+                <div class="casilla-foto-marca foto-casilla" data-index="3"></div>
+                <div class="casilla-foto-marca foto-casilla" data-index="4"></div>
+                <div class="casilla-foto-marca foto-casilla" data-index="5"></div>
+            </div>
+            <input type="file" id="inputGaleriaMarca" accept="image/*" multiple />
+            <p class="galeria-abajo">Máximo 4 fotos</p>
+        </div>
+        <div class="info-usuario">
+            <img class="foto-perfil" src="imagenes/Silueta foto de perfil.webp" alt="Foto de perfil" />
+            <input class="foto" type="file" id="inputFoto" accept="image/*" />
+            <p id="nombre-usuario"></p>
+            <p id="correo-usuario"></p>
+            <p id="telefono-usuario"></p>
+            <p id="tags"></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-izq">
+            <h2>TagMED</h2>
+            <h3>Todos los derechos reservados ®</h3>
+        </div>
+    
+        </footer>
+        <script src="perfil_registrados.js"></script>
+    </body>
+</html>

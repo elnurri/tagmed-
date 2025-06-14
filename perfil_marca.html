@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Marca</title>
+    <link rel="stylesheet" href="planes.css">
+    <link rel="stylesheet" href="perfil_marca.css">
+    <link rel="shortcut icon" href="imagenes/Logo.png" type="image/x-icon">
+</head>
+<body>
+    <div class="logo">
+        <div class="logo-izq">
+            <img src="imagenes/Logo.png" alt="Logo TagMED" onclick="location.href='index.html'">
+            <h1>Bienvenido a TagMED</h1>
+        </div>
+        <div class="perfil-derecha">
+            <p id="nombre-usuario"></p>
+            <img class="foto-perfil" src="imagenes/Silueta foto de perfil.webp" alt="Foto de perfil" />
+            <input class="foto" type="file" id="inputFoto" accept="image/*"/>
+
+            <div class="menu-ajustes">
+                <button onclick="toggleMenu()" class="btn-perfil">Perfil</button>
+                <div class="opciones-ajustes">
+                    <a href="#" onclick="cerrarSesion()">Cerrar sesión</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="perfil-marca-container perfil-marca-flex">
+        <div class="perfil-marca-card perfil-marca-card-margen">
+            <button class="btn-mision" id="btnMision">Descripcion de marca</button>
+            <div id="misionModal" class="modal-mision">
+                <div class="modal-mision-content">
+                    <span class="close-mision" id="closeMision">&times;</span>
+                    <h3>Descripcion de marca</h3>
+                    <p id="descripcionMarca"></p>
+                </div>
+            </div>
+            <h2 class="datos-title">Datos</h2>
+            <div class="datos-item">
+                <img src="imagenes/mapa medellin.png" alt="Dirección" class="icono-dato">
+                <span class="dato-label">Dirección:</span>
+                <span id="direccionMarca" class="dato-value"></span>
+            </div>
+            <div class="datos-item">
+                <img src="imagenes/Chat.png" alt="Teléfono" class="icono-dato">
+                <span class="dato-label">Tel marca: </span>
+                <span id="telefonoMarca" class="dato-value"><p></p></span>
+            </div>
+            <div class="datos-item">
+                <img src="imagenes/Chat.png" alt="Teléfono Admin" class="icono-dato">
+                <span class="dato-label">Tel admin: </span>
+                <span id="telefonoAdmin" class="dato-value"></span>
+            </div>
+            <div class="datos-item">
+                <img src="imagenes/reloj.png" alt="Horario" class="icono-dato">
+                <span class="dato-label">Horario:</span>
+                <span id="horarioMarca" class="dato-value"></span>
+            </div>
+        </div>
+        <div class="contenedor">
+            <div class="contenedor1">
+                <div class="galeria-marca galeria-contenedor">
+                    <h3 class="galeria">Galería de la marca</h3>
+                    <div id="galeriaFotosMarca" class="galeria-fotos-grid">
+                        <div class="casilla-foto-marca foto-casilla" data-index="0"></div>
+                        <div class="casilla-foto-marca foto-casilla" data-index="1"></div>
+                        <div class="casilla-foto-marca foto-casilla" data-index="2"></div>
+                        <div class="casilla-foto-marca foto-casilla" data-index="3"></div>
+                        <div class="casilla-foto-marca foto-casilla" data-index="4"></div>
+                        <div class="casilla-foto-marca foto-casilla" data-index="5"></div>
+                    </div>
+                    <input type="file" id="inputGaleriaMarca" accept="image/*"/>
+                    <p class="galeria-abajo">Máximo 6 fotos. Haz click en una casilla para añadir/cambiar.</p>
+                </div>
+                <div class="comentarios-visitas">
+                    <button class="comentarios" id="btnVerComentarios">Ver comentarios</button>
+                    <div id="modalComentariosMarca" class="modal-comentarios-marca">
+                        <span id="closeComentariosMarca">&times;</span>
+                        <h4>Comentarios de usuarios</h4>
+                        <div id="listaComentariosMarca"></div>
+                    </div>
+                    <div class="contador-visitas" id="contadorVisitas">
+                        <span class="numero-visitas" id="numeroVisitas">0</span>
+                        <span class="texto-visitas">Visitantes tag med</span>
+                    </div>
+                </div>
+            </div>
+            <div id="tagsMarcaContainer" class="tags-marca-container"></div>
+            <div id="tagsExtraContainer" class="tags-marca-container"></div>
+            <div class="add-tag-btn-container">
+                <button id="btnAddTag" class="btn-add-tag">Añadir tag</button>
+            </div>
+            <div id="modalAddTag" class="modal-add-tag">
+                <div class="modal-add-tag-content">
+                    <span class="close-add-tag" id="closeAddTag">&times;</span>
+                    <h3 class="nuevo-tag">Añadir nuevo tag</h3>
+                    <input id="nuevoTagInput" class="input-nuevo-tag" type="text" maxlength="20" placeholder="Escribe el nuevo tag..." />
+                    <button id="guardarNuevoTag" class="btn-guardar-tag">Guardar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-izq">
+            <h2>TagMED</h2>
+            <h3>Todos los derechos reservados ®</h3>
+        </div>
+    </footer>
+    <script src="perfil_marca.js"></script>
+</body>
+</html>
+
+

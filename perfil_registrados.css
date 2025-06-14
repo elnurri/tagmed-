@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+@font-face {
+  font-family: 'Fuente 1';
+  src: url(fuentes/Quicksand-VariableFont_wght.ttf);
+}
+
+.bienvenido-tagmed {
+  font-family: 'Fuente 1', sans-serif;
+}
+
+body {
+  display: grid;
+  min-height: 100dvh;
+  grid-template-rows: auto 1fr auto;
+  height: 100%;
+  flex-direction: column;
+  background-color: white;
+  color: #333;
+  font-family: sans-serif;
+}
+.foto-perfil {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.logo-izq {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.foto {
+  display: none
+}
+
+input[type="text"] {
+  width: 50%;
+  height: 40px;
+  padding: 10px;
+  margin: 20px auto 0 auto;
+  border-radius: 5px;
+  border: 2px solid #2ECC71;
+  background-color: #c6c7c7;
+  font-size: 16px;
+}
+.info-usuario {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7f7f7;
+  padding: 24px 18px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(44,204,113,0.10);
+  width: 400px;
+  height: 600px;
+  margin-right: 40%;
+}
+.info-usuario p {
+  font-size: 1.1rem;
+  color: #222;
+  margin: 8px 0 0 0;
+  text-align: center;
+}
+#telefono-editable, #tags-editable {
+  background: #fff;
+  border-radius: 6px;
+  padding: 2px 8px;
+  border: 1px solid #2ECC71;
+  min-width: 60px;
+  display: inline-block;
+  margin-left: 4px;
+}
+#tags-editable {
+  color: #2ECC71;
+  font-weight: bold;
+}
+
+.footer {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 20px;
+          background-color: #2ECC71;
+          color: black;
+          flex-wrap: wrap;
+        }
+    
+.footer-izq {
+          flex: 1;
+          text-align: left;
+        }
+    
+.footer-der {
+          flex: 1;
+          text-align: right;
+          background: white;
+          color: black;
+          border: none;
+          padding: 10px 20px;
+          border-radius: 12px;
+          font-weight: bold;
+          max-width: 200px;
+          text-align: center;
+          cursor: pointer;
+          padding-right: 20px;
+          transition: #219150;
+        }
+    
+.footer-der:hover {
+          background-color: rgb(198, 208, 209); }
+
+.perfil-layout {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 40px;
+}
+.galeria-marca.galeria-contenedor {
+  background: #f7f7f7;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(44,204,113,0.10);
+  padding: 18px 18px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 8%;
+}
+.galeria-fotos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 80px);
+  grid-template-rows: repeat(2, 80px);
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.casilla-foto-marca.foto-casilla {
+  width: 80px;
+  height: 80px;
+  background: #e0e0e0;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+  transition: box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(44,204,113,0.10);
+}
+.casilla-foto-marca.foto-casilla:hover {
+  box-shadow: 0 4px 16px rgba(44,204,113,0.18);
+  background: #d2f8e5;
+}
+.casilla-foto-marca.foto-casilla img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.galeria-abajo {
+  font-size: 0.95rem;
+  color: #888;
+  margin-top: 6px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .logo {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}

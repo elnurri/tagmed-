@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuario registrado</title>
+    <link rel="stylesheet" href="planes.css">
+    
+    <link rel="shortcut icon" href="imagenes/Logo.png" type="image/x-icon">
+</head>
+<body>
+    <div class="logo">
+        <div class="logo-izq">
+            <img src="imagenes/Logo.png" alt="Logo TagMED" onclick="location.href='index.html'">
+            <h1>Bienvenido a TagMED</h1>
+        </div>
+        <div class="perfil-derecha">
+            <p id="nombre-usuario"></p>
+              <img class="foto-perfil" src="imagenes/Silueta foto de perfil.webp" alt="Foto de perfil"/>
+              <input class="foto" type="file" id="inputFoto" accept="image/*"/> 
+            <div class="menu-ajustes">
+                <button onclick="toggleMenu()" class="btn-perfil">Perfil</button>
+                <div class="opciones-ajustes">
+                    <a href="perfil_registrados.html">Editar perfil</a>
+                    <a href="#" id="link-tags-favoritos">Tags favoritos 💚</a>
+                    <a href="#" onclick="cerrarSesion()">Cerrar sesión</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <input type="text" id="busqueda" placeholder="Buscar restaurante...">
+
+<div class="carrusel-container" id="carrusel">
+  <div class="restaurante"
+     data-nombre="Feroz Restaurante "
+     data-descripcion="Feroz Restaurante Bar es acogedor y moderno, ideal para disfrutar de una buenadata comida en compañía. Además, el restaurante ofrece servicio a domicilio a través de plataformas como Rappi, facilitando el acceso a sus platos desde la comodidad del hogar."
+     data-direccion="Tranvia Bulervard (Calle 49 #29-35) int 107"
+     data-imagen-modal="imagenes/Feroz comida.jpg"
+     data-tags="#restaurante #carne #ensalada #veggie">  
+  <img src="imagenes/Feroz.jpeg" alt="Feroz">
+</div>
+
+  <div class="restaurante" 
+  data-nombre="Romero" 
+  data-descripcion="Romero es un restaurante que celebra la cocina artesanal con una propuesta gastronómica que combina ingredientes frescos y recetas tradicionales con un toque innovador. Su diferenciador radica en la variedad de platos, desde antipastos y risottos hasta pizzas y cacerolas, todos preparados con dedicación y calidad" 
+  data-direccion=" Carrera 32D 9 - 77"
+  data-imagen-modal="imagenes/Romero comida.jpg"
+  data-tags="#restaurante #carnes #pasta #fresco">
+    <img src="imagenes/Romero.jpg" alt="Romero">
+  </div>
+
+  <div class="restaurante" 
+  data-nombre="Bandolero" 
+  data-descripcion="Se autodenomina como la cantina mexicana más chingona de Medellín, ofreciendo una experiencia gastronómica auténtica con platos tradicionales y cócteles en un ambiente vibrante y acogedor."
+  data-direccion="Tranvia Bulervard (Calle 49 #29-35) int 204"
+  data-imagen-modal="imagenes/Bandolero comida.png"
+  data-tags="#restaurante #tradicional #gourmet #perfriendly">
+    <img src="imagenes/Bandolero.jpeg" alt="Bandolero">
+  </div>
+
+    <div class="restaurante" 
+    data-nombre="Emiliano Taquería" 
+    data-descripcion="Emiliano La Taquería es un restaurante que se especializa en ofrecer una experiencia auténtica de la cocina mexicana, destacando por su enfoque en la calidad de los ingredientes y la preparación de sus platos. Su menú incluye una variedad de tacos, quesadillas y otros platillos tradicionales mexicanos, todos elaborados con un toque artesanal y atención al detalle."
+    data-direccion="Carrera 70 # 1 - 46"
+    data-imagen-modal="imagenes/Emiliano la taqueria comida.jpeg"
+    data-tags="#restaurante #mexicano #tacos #tradicion">
+        <img src="imagenes/Emiliano la taqueria.png" alt="Emiliano Taquería">
+</div>
+
+    <div class="restaurante" 
+    data-nombre="La Estación" 
+    data-descripcion="La Estación ha ganado popularidad por su excelente servicio, deliciosa comida y ambiente agradable . Su menú combina lo mejor de la cocina local e internacional, incluyendo platos típicos como la bandeja paisa y cazuelas, así como opciones modernas como hamburguesas gourmet y carnes a la parrilla"
+    data-direccion="Calle 49 # 33-82"
+    data-imagen-modal="imagenes/La estacion comida.jpeg"
+    data-tags="#restaurante #tradicional #perfriendly #restobar">
+        <img src="imagenes/La estacion.jpg" alt="La estación">
+</div>
+
+<div class="restaurante"
+     data-nombre="Paisa Wings "
+     data-descripcion="Paisa Wings es un restaurante especializado en alitas de pollo, ofreciendo una amplia variedad de sabores y salsas para satisfacer todos los gustos. Su enfoque en la calidad de los ingredientes y la preparación artesanal ha hecho que se convierta en un lugar popular entre los amantes de las alitas."
+     data-direccion="Calle 49 # 33-82"
+     data-imagen-modal="imagenes/Paisa comida.jpeg"
+     data-tags="#restaurante #pollo #alitas #salsas">
+  <img src="imagenes/paisawings.jpg" alt="Feroz">
+</div>
+
+<div class="restaurante"
+     data-nombre="Potakos "
+     data-descripcion="Potakos es un restaurante que se especializa en ofrecer una experiencia gastronómica única con un enfoque en la cocina internacional. Su menú incluye una variedad de platos que combinan sabores de diferentes culturas, destacando por su creatividad y presentación."
+     data-direccion="Calle 49 # 33-82"
+     data-imagen-modal="imagenes/Potakos comida.jpeg"
+     data-tags="#restaurante #papas #mexicano #tacos">
+  <img src="imagenes/poakos.png" alt="Feroz">
+</div>
+
+<div class="restaurante"
+     data-nombre="Brooklyn pizzeria"
+     data-descripcion="Brooklyn Pizzería es un restaurante que se especializa en ofrecer auténticas pizzas al estilo neoyorquino, con una masa delgada y crujiente, ingredientes frescos y una variedad de sabores que van desde los clásicos hasta opciones más innovadoras. Su ambiente acogedor y casual lo convierte en un lugar ideal para disfrutar de una buena comida en compañía."
+     data-direccion="calle 47 # 20b - 61"
+     data-imagen-modal="imagenes/Brooklyn comida.jpeg"
+     data-tags="# restaurante #pizzeria #italiano #pizza">
+  <img src="imagenes/Brooklyn.jpeg" alt="Brooklyn Pizzería">
+</div>
+
+<div class="restaurante"
+     data-nombre="Sushimoon "
+     data-descripcion="Sushimoon es un restaurante que se especializa en ofrecer una experiencia gastronómica única con un enfoque en la cocina japonesa. Su menú incluye una variedad de platos que destacan por su frescura y presentación, desde sushi y sashimi hasta ramen y tempura."
+     data-direccion="Carrera 30 #45-33"
+     data-imagen-modal="imagenes/Sushimoon comida.jpeg"
+     data-tags="#restaurante #carne #ensalada #veggie">
+  <img src="imagenes/Sushimoon.jpeg" alt="Sushimoon">
+</div>
+<div class="restaurante"
+     data-nombre="Sushilight "
+     data-descripcion="Sushimoon es un restaurante que se especializa en ofrecer una experiencia gastronómica única con un enfoque en la cocina japonesa. Su menú incluye una variedad de platos que destacan por su frescura y presentación, desde sushi y sashimi hasta ramen y tempura."
+     data-direccion="Circunvalar 75 Trans 39 - 28 HOTEL INNTU"
+     data-imagen-modal="imagenes/Sushiligth comida.jpeg"
+     data-tags="#restaurante #carne #ensalada #veggie">
+  <img src="imagenes/sushilight.png" alt="Sushilight">
+</div>
+
+<div id="miModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <img id="modalImagen" src="imagenes/Feroz comida.jpg" >
+    <h2 id="modalNombre"></h2>
+    <p id="modalDescripcion"></p>
+    <p id="modalDireccion"></p>
+    <p id="modalTags"></p>
+    
+  </div>
+</div>
+<div id="marcas-registradas-list" class="marcas-registradas-list"></div>
+</div>
+
+<script src="planes.js"></script>
+<script src="registrado.js"></script>
+
+<footer class="footer">
+    <div class="footer-izq">
+        <h2>TagMED</h2>
+        <h3>Todos los derechos reservados ®</h3>
+    </div>
+    
+</footer>
+</body>
+</html>
